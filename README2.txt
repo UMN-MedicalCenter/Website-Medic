@@ -21,3 +21,10 @@ php artisan serve (nyalakan server localhost)
 
 composer dump-autoload (optional, kalau ada masalah middleware)
 
+===========================deployment
+
+composer install --optimize-autoloader --no-dev
+php artisan optimize:clear
+php artisan config:clear
+https://medic.umn.ac.id/artisanrun2.php (untuk izin storage)
+https://medic.umn.ac.id/artisanrun2.php (untuk storage symlink ke public)
