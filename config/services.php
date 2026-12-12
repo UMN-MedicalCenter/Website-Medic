@@ -31,4 +31,10 @@ return [
         ],
     ],
 
+    'deploy' => [
+        'webhook' => env('DEPLOY_WEBHOOK_URL'),
+        'repo' => env('DEPLOY_REPO', 'UMN-MedicalCenter/Website-Medic'),
+        'branch' => env('DEPLOY_BRANCH', 'main'),
+    ],
+
 ];
