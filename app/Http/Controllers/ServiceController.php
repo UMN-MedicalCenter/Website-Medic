@@ -21,14 +21,14 @@ class ServiceController extends Controller
 {
     public function index()
     {
-        return view('pages.Service.index', [
+        return view('pages.service.index', [
             'title' => 'Service',
         ]);
     }
 
     public function create()
     {
-        return view('pages.Service.create', [
+        return view('pages.service.create', [
             'title' => 'Service',
         ]);
     }
@@ -132,7 +132,7 @@ class ServiceController extends Controller
 
     public function show()
     {
-        return view('pages.Service.show', [
+        return view('pages.service.show', [
             'title'         => 'Services',
             'notification'  => Service::where('status', 'Pending')->get(),
             'pendings'      => Service::where('status', 'Pending')->orderByDesc('updated_at')->paginate(10),
@@ -146,7 +146,7 @@ class ServiceController extends Controller
     {
         $service = Service::findOrFail($id);
 
-        return view('pages.Service.edit', [
+        return view('pages.service.edit', [
             'service'       => $service,
             'title'         => $service->event_name,
             'notification'  => Service::where('status', 'Pending')->get(),
@@ -180,7 +180,7 @@ class ServiceController extends Controller
 
     public function confirm()
     {
-        return view('pages.Service.confirm', [
+        return view('pages.service.confirm', [
             'title' => 'Service',
         ]);
     }
@@ -260,7 +260,7 @@ class ServiceController extends Controller
     {
         $service = Service::findOrFail($id);
         
-        return view('pages.Service.surat', [
+        return view('pages.service.surat', [
             'service' => $service,
             'title' => 'Surat Pengajuan'
         ]);
