@@ -35,6 +35,8 @@ return [
         'webhook' => env('DEPLOY_WEBHOOK_URL'),
         'repo' => env('DEPLOY_REPO', 'UMN-MedicalCenter/Website-Medic'),
         'branch' => env('DEPLOY_BRANCH', 'main'),
+        'token' => env('DEPLOY_TOKEN'),
+        'verify_ssl' => env('DEPLOY_VERIFY_SSL', true),
     ],
 
 ];
