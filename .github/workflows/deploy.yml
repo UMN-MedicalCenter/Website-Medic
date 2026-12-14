@@ -16,4 +16,5 @@ jobs:
           sleep 10
           curl --fail-with-body -sS -X POST \
             -H "X-Deploy-Token: $DEPLOY_TOKEN" \
+            -H "Content-Type: application/json" -d '{}' \
             https://medic.umn.ac.id/_deploy
