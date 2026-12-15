@@ -45,7 +45,7 @@ class DeployTrigger
         try {
             $hook = Http::timeout(60)
                 ->withOptions(['verify' => (bool) config('services.deploy.verify_ssl')])
-                ->get($webhook);
+                ->post($webhook, ['source' => 'github-actions']);
         } catch (\Throwable $e) {
             Log::warning('deploy: gagal memanggil webhook', ['error' => $e->getMessage()]);
             return 'error: gagal memanggil webhook';
