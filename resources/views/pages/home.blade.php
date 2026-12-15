@@ -6,7 +6,7 @@
     <div class="w-full flex flex-col md:flex-row items-center justify-between fade-zoom md:py-20">
         <div class="text-center md:text-left md:w-3/5 px-6 pt-8 md:pt-0 pb-8 md:pb-0">
             <h1 class="text-6xl md:text-7xl font-bold text-primary">UMN MEDICAL CENTER</h1>
-            <h2 class="text-4xl md:text-5xl font-semibold text-primary mt-4">GEN XIII</h2>
+            <h2 class="text-4xl md:text-5xl font-semibold text-primary mt-4">GEN XII</h2>
         </div>
         <div class="relative fade-zoom order-first md:order-none sm:my-6 md:my-0 mt-8 md:mt-0">
             <div class="rounded-full bg-[#048C6A] p-4 shadow-[0px_0px_20px_rgba(0,0,0,0.5)]">
